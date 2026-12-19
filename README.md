@@ -10,14 +10,15 @@ Every credential in this repository links to the **issuer's official verificatio
 | | Credential | Issuer | Type | Issued | Valid until | Verification |
 |:-:|---|---|---|---|---|---|
 | ![AI Foundations](credentials/openai-academy-ai-foundations/thumb.png) | [**AI Foundations**](credentials/openai-academy-ai-foundations) | OpenAI Academy | Badge | 2026-12-19 | 2027-06-19 | [Verify](https://oaiacademy.credential.net/91f13d42-d783-452e-adb2-45c18d8915b6) |
+| ![Applied AI Foundations](credentials/openai-academy-applied-ai-foundations/thumb.png) | [**Applied AI Foundations**](credentials/openai-academy-applied-ai-foundations) | OpenAI Academy | Badge | 2026-12-19 | 2027-06-19 | [Verify](https://oaiacademy.credential.net/d4196f01-9199-45ab-b09c-bfc6cc57095f) |
 
-**1 credential**
+**2 credentials**
 <!-- CREDENTIALS:END -->
 
 ## Skills
 
 <!-- SKILLS:START -->
-`AI and LLM fundamentals` · `Context setting` · `Output evaluation` · `Prompt writing` · `Responsible AI use`
+`AI and LLM fundamentals` · `AI workflow design` · `Capability selection` · `Context setting` · `Multi-step task decomposition` · `Output evaluation` · `Prompt writing` · `Responsible AI use` · `Reusable AI workflow planning` · `Workflow review checkpoints`
 <!-- SKILLS:END -->
 
 ## How to verify a credential
